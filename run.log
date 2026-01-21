@@ -1,0 +1,106 @@
+[2026-01-05 12:28:48][INFO] Running WITHOUT Weights & Biases logging.
+[2026-01-05 12:28:49][INFO] Using device: cuda
+[2026-01-05 12:28:50][INFO] Loaded dataset with 2522 samples, 2 classes, 2 domains.
+[2026-01-05 12:51:03][INFO] Fitted DomainHarmonizer on training split.
+[2026-01-05 12:51:05][INFO] Instantiated backbone 'vit_base_patch16_224'.
+[2026-01-05 13:00:58][INFO] Computed embeddings of shape torch.Size([2522, 768]).
+[2026-01-05 13:00:58][INFO] Graph built with 2522 nodes and 25220 edges (k=10).
+[2026-01-05 13:00:58][INFO] === Active Learning Round 1/10 ===
+Labeled samples in train pool: 88
+[2026-01-05 13:00:58][INFO] [round 0] Epoch 1/30 - train loss: 0.6723
+[2026-01-05 13:00:59][INFO] [round 0] Epoch 6/30 - train loss: 0.7063
+[2026-01-05 13:00:59][INFO] [round 0] Epoch 12/30 - train loss: 0.6608
+[2026-01-05 13:00:59][INFO] [round 0] Epoch 18/30 - train loss: 0.6032
+[2026-01-05 13:00:59][INFO] [round 0] Epoch 24/30 - train loss: 0.5904
+[2026-01-05 13:00:59][INFO] [round 0] Epoch 30/30 - train loss: 0.5903
+[2026-01-05 13:00:59][INFO] Round 1 - val_accuracy=0.6215, test_accuracy=0.6376
+[2026-01-05 13:00:59][INFO] Acquired 32 new labeled samples.
+[2026-01-05 13:00:59][INFO] === Active Learning Round 2/10 ===
+Labeled samples in train pool: 120
+[2026-01-05 13:00:59][INFO] [round 1] Epoch 1/30 - train loss: 0.6699
+[2026-01-05 13:00:59][INFO] [round 1] Epoch 6/30 - train loss: 0.6474
+[2026-01-05 13:00:59][INFO] [round 1] Epoch 12/30 - train loss: 0.6428
+[2026-01-05 13:00:59][INFO] [round 1] Epoch 18/30 - train loss: 0.6205
+[2026-01-05 13:00:59][INFO] [round 1] Epoch 24/30 - train loss: 0.5958
+[2026-01-05 13:00:59][INFO] [round 1] Epoch 30/30 - train loss: 0.5735
+[2026-01-05 13:00:59][INFO] Round 2 - val_accuracy=0.6016, test_accuracy=0.6455
+[2026-01-05 13:00:59][INFO] Acquired 32 new labeled samples.
+[2026-01-05 13:00:59][INFO] === Active Learning Round 3/10 ===
+Labeled samples in train pool: 152
+[2026-01-05 13:00:59][INFO] [round 2] Epoch 1/30 - train loss: 0.7450
+[2026-01-05 13:00:59][INFO] [round 2] Epoch 6/30 - train loss: 0.6317
+[2026-01-05 13:00:59][INFO] [round 2] Epoch 12/30 - train loss: 0.6340
+[2026-01-05 13:00:59][INFO] [round 2] Epoch 18/30 - train loss: 0.6334
+[2026-01-05 13:00:59][INFO] [round 2] Epoch 24/30 - train loss: 0.6073
+[2026-01-05 13:00:59][INFO] [round 2] Epoch 30/30 - train loss: 0.5996
+[2026-01-05 13:00:59][INFO] Round 3 - val_accuracy=0.6056, test_accuracy=0.6614
+[2026-01-05 13:00:59][INFO] Acquired 32 new labeled samples.
+[2026-01-05 13:00:59][INFO] === Active Learning Round 4/10 ===
+Labeled samples in train pool: 184
+[2026-01-05 13:00:59][INFO] [round 3] Epoch 1/30 - train loss: 0.6999
+[2026-01-05 13:00:59][INFO] [round 3] Epoch 6/30 - train loss: 0.6296
+[2026-01-05 13:00:59][INFO] [round 3] Epoch 12/30 - train loss: 0.6026
+[2026-01-05 13:00:59][INFO] [round 3] Epoch 18/30 - train loss: 0.5847
+[2026-01-05 13:00:59][INFO] [round 3] Epoch 24/30 - train loss: 0.5971
+[2026-01-05 13:00:59][INFO] [round 3] Epoch 30/30 - train loss: 0.5453
+[2026-01-05 13:00:59][INFO] Round 4 - val_accuracy=0.6454, test_accuracy=0.6733
+[2026-01-05 13:00:59][INFO] Acquired 32 new labeled samples.
+[2026-01-05 13:00:59][INFO] === Active Learning Round 5/10 ===
+Labeled samples in train pool: 216
+[2026-01-05 13:00:59][INFO] [round 4] Epoch 1/30 - train loss: 0.6465
+[2026-01-05 13:00:59][INFO] [round 4] Epoch 6/30 - train loss: 0.6027
+[2026-01-05 13:00:59][INFO] [round 4] Epoch 12/30 - train loss: 0.5842
+[2026-01-05 13:00:59][INFO] [round 4] Epoch 18/30 - train loss: 0.5732
+[2026-01-05 13:00:59][INFO] [round 4] Epoch 24/30 - train loss: 0.5759
+[2026-01-05 13:00:59][INFO] [round 4] Epoch 30/30 - train loss: 0.5566
+[2026-01-05 13:00:59][INFO] Round 5 - val_accuracy=0.6454, test_accuracy=0.6832
+[2026-01-05 13:00:59][INFO] Acquired 32 new labeled samples.
+[2026-01-05 13:00:59][INFO] === Active Learning Round 6/10 ===
+Labeled samples in train pool: 248
+[2026-01-05 13:00:59][INFO] [round 5] Epoch 1/30 - train loss: 0.6864
+[2026-01-05 13:00:59][INFO] [round 5] Epoch 6/30 - train loss: 0.6020
+[2026-01-05 13:00:59][INFO] [round 5] Epoch 12/30 - train loss: 0.6029
+[2026-01-05 13:00:59][INFO] [round 5] Epoch 18/30 - train loss: 0.5878
+[2026-01-05 13:00:59][INFO] [round 5] Epoch 24/30 - train loss: 0.5403
+[2026-01-05 13:00:59][INFO] [round 5] Epoch 30/30 - train loss: 0.5468
+[2026-01-05 13:00:59][INFO] Round 6 - val_accuracy=0.6773, test_accuracy=0.6812
+[2026-01-05 13:00:59][INFO] Acquired 32 new labeled samples.
+[2026-01-05 13:00:59][INFO] === Active Learning Round 7/10 ===
+Labeled samples in train pool: 280
+[2026-01-05 13:01:00][INFO] [round 6] Epoch 1/30 - train loss: 0.6238
+[2026-01-05 13:01:00][INFO] [round 6] Epoch 6/30 - train loss: 0.5849
+[2026-01-05 13:01:00][INFO] [round 6] Epoch 12/30 - train loss: 0.5869
+[2026-01-05 13:01:00][INFO] [round 6] Epoch 18/30 - train loss: 0.5636
+[2026-01-05 13:01:00][INFO] [round 6] Epoch 24/30 - train loss: 0.5532
+[2026-01-05 13:01:00][INFO] [round 6] Epoch 30/30 - train loss: 0.5506
+[2026-01-05 13:01:00][INFO] Round 7 - val_accuracy=0.6693, test_accuracy=0.6752
+[2026-01-05 13:01:00][INFO] Acquired 32 new labeled samples.
+[2026-01-05 13:01:00][INFO] === Active Learning Round 8/10 ===
+Labeled samples in train pool: 312
+[2026-01-05 13:01:00][INFO] [round 7] Epoch 1/30 - train loss: 0.7400
+[2026-01-05 13:01:00][INFO] [round 7] Epoch 6/30 - train loss: 0.6041
+[2026-01-05 13:01:00][INFO] [round 7] Epoch 12/30 - train loss: 0.5877
+[2026-01-05 13:01:00][INFO] [round 7] Epoch 18/30 - train loss: 0.5818
+[2026-01-05 13:01:00][INFO] [round 7] Epoch 24/30 - train loss: 0.5646
+[2026-01-05 13:01:00][INFO] [round 7] Epoch 30/30 - train loss: 0.5448
+[2026-01-05 13:01:00][INFO] Round 8 - val_accuracy=0.6693, test_accuracy=0.6752
+[2026-01-05 13:01:00][INFO] Acquired 32 new labeled samples.
+[2026-01-05 13:01:00][INFO] === Active Learning Round 9/10 ===
+Labeled samples in train pool: 344
+[2026-01-05 13:01:00][INFO] [round 8] Epoch 1/30 - train loss: 0.7460
+[2026-01-05 13:01:00][INFO] [round 8] Epoch 6/30 - train loss: 0.6220
+[2026-01-05 13:01:00][INFO] [round 8] Epoch 12/30 - train loss: 0.5979
+[2026-01-05 13:01:00][INFO] [round 8] Epoch 18/30 - train loss: 0.5846
+[2026-01-05 13:01:00][INFO] [round 8] Epoch 24/30 - train loss: 0.5842
+[2026-01-05 13:01:00][INFO] [round 8] Epoch 30/30 - train loss: 0.5750
+[2026-01-05 13:01:00][INFO] Round 9 - val_accuracy=0.6693, test_accuracy=0.6752
+[2026-01-05 13:01:00][INFO] Acquired 32 new labeled samples.
+[2026-01-05 13:01:00][INFO] === Active Learning Round 10/10 ===
+Labeled samples in train pool: 376
+[2026-01-05 13:01:00][INFO] [round 9] Epoch 1/30 - train loss: 0.6616
+[2026-01-05 13:01:00][INFO] [round 9] Epoch 6/30 - train loss: 0.5980
+[2026-01-05 13:01:00][INFO] [round 9] Epoch 12/30 - train loss: 0.6029
+[2026-01-05 13:01:00][INFO] [round 9] Epoch 18/30 - train loss: 0.5978
+[2026-01-05 13:01:00][INFO] [round 9] Epoch 24/30 - train loss: 0.5804
+[2026-01-05 13:01:00][INFO] [round 9] Epoch 30/30 - train loss: 0.5771
+[2026-01-05 13:01:00][INFO] Round 10 - val_accuracy=0.6693, test_accuracy=0.6752

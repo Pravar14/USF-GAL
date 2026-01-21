@@ -1,0 +1,30 @@
+program: -m usf_gal.main_al
+method: bayes
+metric:
+  name: val/accuracy
+  goal: maximize
+parameters:
+  learning_rate:
+    min: 0.0001
+    max: 0.005
+  weight_decay:
+    min: 0.0
+    max: 0.001
+  initial_labeled_fraction:
+    values: [0.02, 0.05, 0.1]
+  acquisition_batch_size:
+    values: [16, 32, 64]
+  knn_k:
+    values: [5, 10, 20]
+  gnn_hidden_dim:
+    values: [128, 256, 512]
+  num_epochs_per_round:
+    values: [15, 30]
+command:
+  - ${env}
+  - python
+  - -m
+  - usf_gal.main_al
+  - --csv=data/metadata.csv
+  - --root=data/images
+  - --project=usf_gal
